@@ -1,6 +1,6 @@
 {
     "exportFormatVersion": 2,
-    "exportTime": "2026-01-26 20:38:59",
+    "exportTime": "2026-01-27 14:14:46",
     "containerVersion": {
         "path": "accounts/6330228999/containers/239793537/versions/0",
         "accountId": "6330228999",
@@ -4703,10 +4703,10 @@
                     {
                         "type": "TEMPLATE",
                         "key": "javascript",
-                        "value": "function () {\n\n  function getCookie(name) {\n    var match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));\n    return match ? match[2] : null;\n  }\n\n  function setCookie(name, value, days) {\n    var date = new Date();\n    date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));\n    document.cookie =\n      name + \"=\" + value +\n      \"; expires=\" + date.toUTCString() +\n      \"; path=/; SameSite=None; Secure\";\n  }\n\n  function getParam(name) {\n    return new URLSearchParams(window.location.search).get(name);\n  }\n\n  /* 1️⃣ COOKIE */\n  var fbc = getCookie('_fbc');\n  if (fbc) {\n    return fbc;\n  }\n\n  var timestamp = Math.floor(Date.now() / 1000);\n\n  /* 2️⃣ URL */\n  var fbcFromUrl = getParam('fbc');\n  if (fbcFromUrl) {\n    setCookie('_fbc', fbcFromUrl, 90);\n    return fbcFromUrl;\n  }\n\n  var fbclid = getParam('fbclid');\n  if (fbclid) {\n    /*\n      Formato oficial do _fbc:\n      fb.1.<timestamp>.<fbclid>\n    */\n    var generatedFromFbclid = 'fb.1.' + timestamp + '.' + fbclid;\n    setCookie('_fbc', generatedFromFbclid, 90);\n    return generatedFromFbclid;\n  }\n\n  /* 3️⃣ FALLBACK */\n  var fallback =\n    'bt.1.' +\n    timestamp +\n    '.' +\n    Math.random().toString(36).substring(2, 12);\n\n  setCookie('_fbc', fallback, 90);\n  return fallback;\n}\n"
+                        "value": "function () {\n\n  function getCookie(name) {\n    var match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));\n    return match ? match[2] : null;\n  }\n\n  function setCookie(name, value, days) {\n    var date = new Date();\n    date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));\n    document.cookie =\n      name + \"=\" + value +\n      \"; expires=\" + date.toUTCString() +\n      \"; path=/; SameSite=None; Secure\";\n  }\n\n  function getParam(name) {\n    return new URLSearchParams(window.location.search).get(name);\n  }\n\n  /* 1️⃣ COOKIE */\n  var fbc = getCookie('_fbc');\n  if (fbc) {\n    return fbc;\n  }\n\n  var timestamp = Math.floor(Date.now() / 1000);\n\n  /* 2️⃣ URL */\n  var fbcFromUrl = getParam('fbc');\n  if (fbcFromUrl) {\n    setCookie('_fbc', fbcFromUrl, 90);\n    return fbcFromUrl;\n  }\n\n  var fbclid = getParam('fbclid');\n  if (fbclid) {\n    /*\n      Formato oficial do _fbc:\n      fb.1.<timestamp>.<fbclid>\n    */\n    var generatedFromFbclid = 'fb.1.' + timestamp + '.' + fbclid;\n    setCookie('_fbc', generatedFromFbclid, 90);\n    return generatedFromFbclid;\n  }\n\n  /* 3️⃣ FALLBACK */\n  var fallback =\n    'fb.1.' +\n    timestamp +\n    '.' +\n    Math.random().toString(36).substring(2, 12);\n\n  setCookie('_fbc', fallback, 90);\n  return fallback;\n}\n"
                     }
                 ],
-                "fingerprint": "1767701670549",
+                "fingerprint": "1769523098515",
                 "formatValue": {}
             },
             {
@@ -5731,7 +5731,7 @@
                 "name": "Video URL"
             }
         ],
-        "fingerprint": "1769459939515",
+        "fingerprint": "1769523286863",
         "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/6330228999/containers/239793537/versions/0?apiLink=version",
         "customTemplate": [
             {
